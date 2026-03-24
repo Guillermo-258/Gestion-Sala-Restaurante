@@ -1,0 +1,22 @@
+C:\Users\Adrian y Guillermo\OneDrive\Escritorio\Tercer Curso Ingeniería Informática\Interfaces Gráficas\Trabajo\Trabajo Interfaces\Trabajo interfaces\obj\Debug\Trabajo interfaces.csproj.AssemblyReference.cache
+C:\Users\Adrian y Guillermo\OneDrive\Escritorio\Tercer Curso Ingeniería Informática\Interfaces Gráficas\Trabajo\Trabajo Interfaces\Trabajo interfaces\obj\Debug\App.g.cs
+C:\Users\Adrian y Guillermo\OneDrive\Escritorio\Tercer Curso Ingeniería Informática\Interfaces Gráficas\Trabajo\Trabajo Interfaces\Trabajo interfaces\obj\Debug\Trabajo interfaces_MarkupCompile.cache
+C:\Users\Adrian y Guillermo\OneDrive\Escritorio\Tercer Curso Ingeniería Informática\Interfaces Gráficas\Trabajo\Trabajo Interfaces\Trabajo interfaces\obj\Debug\MainWindow.g.cs
+C:\Users\Adrian y Guillermo\OneDrive\Escritorio\Tercer Curso Ingeniería Informática\Interfaces Gráficas\Trabajo\Trabajo Interfaces\Trabajo interfaces\obj\Debug\Trabajo interfaces_MarkupCompile.lref
+C:\Users\Adrian y Guillermo\OneDrive\Escritorio\Tercer Curso Ingeniería Informática\Interfaces Gráficas\Trabajo\Trabajo Interfaces\Trabajo interfaces\bin\Debug\Trabajo interfaces.exe.config
+C:\Users\Adrian y Guillermo\OneDrive\Escritorio\Tercer Curso Ingeniería Informática\Interfaces Gráficas\Trabajo\Trabajo Interfaces\Trabajo interfaces\bin\Debug\Trabajo interfaces.exe
+C:\Users\Adrian y Guillermo\OneDrive\Escritorio\Tercer Curso Ingeniería Informática\Interfaces Gráficas\Trabajo\Trabajo Interfaces\Trabajo interfaces\bin\Debug\Trabajo interfaces.pdb
+C:\Users\Adrian y Guillermo\OneDrive\Escritorio\Tercer Curso Ingeniería Informática\Interfaces Gráficas\Trabajo\Trabajo Interfaces\Trabajo interfaces\obj\Debug\MainWindow.baml
+C:\Users\Adrian y Guillermo\OneDrive\Escritorio\Tercer Curso Ingeniería Informática\Interfaces Gráficas\Trabajo\Trabajo Interfaces\Trabajo interfaces\obj\Debug\Trabajo interfaces.g.resources
+C:\Users\Adrian y Guillermo\OneDrive\Escritorio\Tercer Curso Ingeniería Informática\Interfaces Gráficas\Trabajo\Trabajo Interfaces\Trabajo interfaces\obj\Debug\Trabajo_interfaces.Properties.Resources.resources
+C:\Users\Adrian y Guillermo\OneDrive\Escritorio\Tercer Curso Ingeniería Informática\Interfaces Gráficas\Trabajo\Trabajo Interfaces\Trabajo interfaces\obj\Debug\Trabajo interfaces.csproj.GenerateResource.cache
+C:\Users\Adrian y Guillermo\OneDrive\Escritorio\Tercer Curso Ingeniería Informática\Interfaces Gráficas\Trabajo\Trabajo Interfaces\Trabajo interfaces\obj\Debug\Trabajo interfaces.csproj.CoreCompileInputs.cache
+C:\Users\Adrian y Guillermo\OneDrive\Escritorio\Tercer Curso Ingeniería Informática\Interfaces Gráficas\Trabajo\Trabajo Interfaces\Trabajo interfaces\obj\Debug\Trabajo interfaces.exe
+C:\Users\Adrian y Guillermo\OneDrive\Escritorio\Tercer Curso Ingeniería Informática\Interfaces Gráficas\Trabajo\Trabajo Interfaces\Trabajo interfaces\obj\Debug\Trabajo interfaces.pdb
+C:\Users\Adrian y Guillermo\OneDrive\Escritorio\Tercer Curso Ingeniería Informática\Interfaces Gráficas\Trabajo\Trabajo Interfaces\Trabajo interfaces\obj\Debug\Window1.g.cs
+C:\Users\Adrian y Guillermo\OneDrive\Escritorio\Tercer Curso Ingeniería Informática\Interfaces Gráficas\Trabajo\Trabajo Interfaces\Trabajo interfaces\obj\Debug\Window1.baml
+C:\Users\Adrian y Guillermo\OneDrive\Escritorio\Tercer Curso Ingeniería Informática\Interfaces Gráficas\Trabajo\Trabajo Interfaces\Trabajo interfaces\obj\Debug\VentanaComanda.g.cs
+C:\Users\Adrian y Guillermo\OneDrive\Escritorio\Tercer Curso Ingeniería Informática\Interfaces Gráficas\Trabajo\Trabajo Interfaces\Trabajo interfaces\obj\Debug\VentanaComanda.baml
+C:\Users\Adrian y Guillermo\OneDrive\Escritorio\Tercer Curso Ingeniería Informática\Interfaces Gráficas\Trabajo\Trabajo Interfaces\Trabajo interfaces\bin\Debug\Newtonsoft.Json.dll
+C:\Users\Adrian y Guillermo\OneDrive\Escritorio\Tercer Curso Ingeniería Informática\Interfaces Gráficas\Trabajo\Trabajo Interfaces\Trabajo interfaces\bin\Debug\Newtonsoft.Json.xml
+C:\Users\Adrian y Guillermo\OneDrive\Escritorio\Tercer Curso Ingeniería Informática\Interfaces Gráficas\Trabajo\Trabajo Interfaces\Trabajo interfaces\obj\Debug\Trabajo .9F8F4315.Up2Date
